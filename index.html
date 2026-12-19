@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Morgan — Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills, and contact details." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Alex Morgan</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-content">
+        <div class="badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Available for freelance &amp; full-time roles
+        </div>
+        <h1>Designing &amp; building clean, fast web experiences.</h1>
+        <p class="hero-lead">
+          Hi, I'm <strong>Alex Morgan</strong> — a web developer and UI designer focused on turning ideas into accessible, thoughtful digital products.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Simplicity backed by solid engineering.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            I build responsive websites and web applications with an emphasis on clarity, speed, and usability. Over the past few years I've worked with startups and small teams to ship landing pages, design systems, and full-stack tools.
+          </p>
+          <p>
+            When I'm not coding, I enjoy photography, exploring minimal interface patterns, and writing notes on frontend craft.
+          </p>
+          <dl class="stats">
+            <div>
+              <dt>Experience</dt>
+              <dd>4+ Years</dd>
+            </div>
+            <div>
+              <dt>Projects Shipped</dt>
+              <dd>25+</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Remote / Worldwide</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web App</button>
+            <button class="filter-btn" type="button" data-filter="design">UI / Design</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card" data-category="web">
+            <div class="card-thumb thumb-1" aria-hidden="true">
+              <span>01</span>
+            </div>
+            <div class="card-body">
+              <div class="tags">
+                <span>HTML / CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <h3>Taskflow Minimalist Planner</h3>
+              <p>A keyboard-friendly daily task planner with local persistence, drag-free priority sorting, and distraction-free focus mode.</p>
+              <div class="card-links">
+                <a href="#contact">Live Demo &rarr;</a>
+                <a href="#contact">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="design">
+            <div class="card-thumb thumb-2" aria-hidden="true">
+              <span>02</span>
+            </div>
+            <div class="card-body">
+              <div class="tags">
+                <span>Design System</span>
+                <span>Figma</span>
+              </div>
+              <h3>Lumen UI Kit</h3>
+              <p>A lightweight component library and token system crafted for editorial blogs, documentation sites, and SaaS dashboards.</p>
+              <div class="card-links">
+                <a href="#contact">Case Study &rarr;</a>
+                <a href="#contact">Preview</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="web">
+            <div class="card-thumb thumb-3" aria-hidden="true">
+              <span>03</span>
+            </div>
+            <div class="card-body">
+              <div class="tags">
+                <span>React</span>
+                <span>API</span>
+              </div>
+              <h3>Pulse Weather &amp; Air</h3>
+              <p>Fast weather dashboard displaying hourly forecasts, UV index, and air quality metrics with clean visual indicators.</p>
+              <div class="card-links">
+                <a href="#contact">Live Demo &rarr;</a>
+                <a href="#contact">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow">Capabilities</p>
+        <h2>Skills &amp; Tools</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5 &amp; Semantic Markup</li>
+              <li>Modern CSS, Grid &amp; Flexbox</li>
+              <li>JavaScript (ES6+) / TypeScript</li>
+              <li>React &amp; Next.js</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Design</h3>
+            <ul>
+              <li>Responsive &amp; Mobile-First UI</li>
+              <li>Design Systems &amp; Tokens</li>
+              <li>Accessibility (WCAG)</li>
+              <li>Figma Prototyping</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Workflow</h3>
+            <ul>
+              <li>Git &amp; GitHub</li>
+              <li>REST APIs &amp; Node.js</li>
+              <li>Performance Optimization</li>
+              <li>Automated Testing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's work together.</h2>
+          <p class="contact-copy">
+            Have a project in mind or just want to say hello? Send a message using the form or reach out directly.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com" target="_blank" rel="noreferrer">github.com/alexmorgan</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/alexmorgan</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Alex Morgan. Built with care.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
